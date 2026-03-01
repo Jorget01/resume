@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00e676"/>
+      <stop offset="1" stop-color="#00a84a"/>
+    </linearGradient>
+  </defs>
+  <rect width="88" height="31" fill="url(#m)"/>
+  <rect x="1" y="1" width="86" height="29" fill="none" stroke="#000" opacity=".35"/>
+  <rect x="5" y="6" width="19" height="19" fill="#0a0a0a" stroke="#000" opacity=".55"/>
+  <path d="M8 22V9h2l4.5 6 4.5-6h2v13h-2v-8l-4.5 6-4.5-6v8H8z" fill="#00e676"/>
+  <g font-family="Verdana, Arial, sans-serif" font-size="9.5" fill="#0a0a0a">
+    <text x="28" y="14">Modrinth</text>
+    <text x="28" y="25" fill="#0a0a0a">Jorget</text>
+  </g>
+</svg>
+

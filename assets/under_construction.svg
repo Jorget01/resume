@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31">
+  <rect width="88" height="31" fill="#000"/>
+  <path d="M0 31 L31 0 H57 L26 31 Z" fill="#ffcc00"/>
+  <path d="M31 31 L62 0 H88 L57 31 Z" fill="#ffcc00"/>
+  <rect x="1" y="1" width="86" height="29" fill="none" stroke="#fff" opacity=".35"/>
+  <g font-family="Verdana, Arial, sans-serif" font-size="7.5" font-weight="700" fill="#000">
+    <text x="6" y="18">UNDER</text>
+    <text x="38" y="18">CONSTRUCTION</text>
+  </g>
+</svg>
+

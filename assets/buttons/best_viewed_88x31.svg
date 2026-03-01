@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31">
+  <rect width="88" height="31" fill="#001a33"/>
+  <rect x="1" y="1" width="86" height="29" fill="none" stroke="#66aaff" opacity=".7"/>
+  <g font-family="Verdana, Arial, sans-serif" font-size="8" fill="#fff">
+    <text x="6" y="12">BEST VIEWED IN</text>
+    <text x="6" y="22" fill="#ffcc00">YOUR BROWSER</text>
+  </g>
+  <rect x="67" y="6" width="15" height="12" fill="#000" stroke="#66aaff" opacity=".9"/>
+  <rect x="69" y="8" width="11" height="7" fill="#0c4c8a"/>
+  <rect x="71" y="19" width="7" height="2" fill="#66aaff"/>
+</svg>
+

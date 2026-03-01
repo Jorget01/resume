@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Avatar placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b7db8"/>
+      <stop offset="1" stop-color="#1a4f80"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <rect x="6" y="6" width="244" height="244" fill="none" stroke="#000" opacity=".35" stroke-width="4"/>
+  <circle cx="128" cy="102" r="46" fill="#ffe0bd" opacity=".9"/>
+  <path d="M52 228c12-46 54-74 76-74s64 28 76 74" fill="#ffe0bd" opacity=".85"/>
+  <g font-family="Verdana, Arial, sans-serif" fill="#ffcc00" font-weight="700" font-size="20">
+    <text x="128" y="30" text-anchor="middle">Jorget</text>
+  </g>
+  <g font-family="Courier New, monospace" fill="#fff" font-size="12">
+    <text x="128" y="246" text-anchor="middle">avatar.jpg not found</text>
+  </g>
+</svg>
+
